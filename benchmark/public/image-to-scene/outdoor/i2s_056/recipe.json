@@ -1,0 +1,38 @@
+{
+  "schema_version": "code4scene.recipe.v1",
+  "case_id": "i2s_056",
+  "setting": "image-to-scene/outdoor",
+  "scene_id": "route66-gas-station",
+  "scene_spec": "../../../scenes/route66-gas-station/scene.json",
+  "source_map": "/Game/Gas_Station/Maps/Demo_Scene",
+  "ground_truth_map": "/Game/Code4SceneGT/route66-gas-station/GT",
+  "input_map": "/Game/Code4SceneInputs/i2s_056/Input",
+  "level_structure": [],
+  "operations": [
+    {
+      "op": "set_transform",
+      "target": "sca_source_ca978466ca545004b04e0a05c8b87633",
+      "location_cm": [
+        -1406.909423828125,
+        502.677734375,
+        130.96099853515625
+      ],
+      "rotation_deg": [
+        0.30027559399604786,
+        -61.25299072265626,
+        5.2687954902648935
+      ],
+      "scale": [
+        2.0454343020915986,
+        1.7155255436897279,
+        1.9134707987308501
+      ]
+    },
+    {
+      "op": "remove_actor",
+      "target": "sca_source_6d35b98f6e9058fcb741ae0ff65a04f8"
+    }
+  ],
+  "expected_input_fingerprint": "input.fingerprint.json",
+  "expected_ground_truth_fingerprint": "../../../scenes/route66-gas-station/gt.fingerprint.json"
+}

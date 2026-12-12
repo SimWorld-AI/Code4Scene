@@ -1,0 +1,52 @@
+{
+  "schema_version": "code4scene.recipe.v1",
+  "case_id": "i2s_062",
+  "setting": "image-to-scene/outdoor",
+  "scene_id": "train-station",
+  "scene_spec": "../../../scenes/train-station/scene.json",
+  "source_map": "/Game/TrainStation/Maps/TrainStation_Optimised",
+  "ground_truth_map": "/Game/Code4SceneGT/train-station/GT",
+  "input_map": "/Game/Code4SceneInputs/i2s_062/Input",
+  "level_structure": [],
+  "operations": [
+    {
+      "op": "set_static_mesh",
+      "target": "sca_source_f0c780dd9c005ce898116137e2f9a4fc",
+      "component": "StaticMeshComponent0",
+      "static_mesh": "/Game/TrainStation/Meshes/SM_StreetSigns_NoEntry.SM_StreetSigns_NoEntry",
+      "replaces": "/Game/TrainStation/Meshes/SM_StreetSigns_Crossing.SM_StreetSigns_Crossing",
+      "expect": {
+        "material_slots": [
+          {
+            "component_identity": "StaticMeshComponent0|/Script/Engine.StaticMeshComponent",
+            "is_dynamic": false,
+            "material_class_path": "/Script/Engine.MaterialInstanceConstant",
+            "material_path": "/Game/TrainStation/Materials/Mi_StreetSigns.Mi_StreetSigns",
+            "slot_index": 0
+          }
+        ]
+      }
+    },
+    {
+      "op": "set_transform",
+      "target": "sca_source_f0c780dd9c005ce898116137e2f9a4fc",
+      "location_cm": [
+        -276.8944091796875,
+        -1488.8681640625,
+        -1020.0
+      ],
+      "rotation_deg": [
+        0.0,
+        -25.000167846679688,
+        0.0
+      ],
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    }
+  ],
+  "expected_input_fingerprint": "input.fingerprint.json",
+  "expected_ground_truth_fingerprint": "../../../scenes/train-station/gt.fingerprint.json"
+}

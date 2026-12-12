@@ -24,8 +24,11 @@ Op vocabulary (``operations[*].op``)
                       ``class``), ``object_name`` (the actor's object name, which
                       the exporter uses for generated IDs), ``label``, absolute
                       transform, optional ``identity_tag`` (write an explicit
-                      stable-ID tag) and ``expect`` (component assets, material
-                      slots and tags the editor must report for the new actor).
+                      stable-ID tag), optional ``tags`` (the actor's tags apart
+                      from the stable-ID tag; default: the ``expect.like``
+                      template's tags without its benchmark tags) and
+                      ``expect`` (component assets, material slots and tags the
+                      editor must report for the new actor).
 ``set_label``         ``target``, ``label``.
 ``set_component_property`` ``target``, ``component_class``, ``property``, ``value``.
 
@@ -73,6 +76,19 @@ def explicit_stable_id(tags: Iterable[Any]) -> str | None:
         if key.strip().lower() in ("simcodearena.stable_actor_id", "stable_actor_id") and value.strip():
             return value.strip()
     return None
+
+
+def _benchmark_tags(tags: Iterable[Any]) -> dict[str, str]:
+    """``actor_origin`` / ``actor_role`` / ``logical_object_id`` from ``simcodearena.*`` tags."""
+
+    found: dict[str, str] = {}
+    for tag in tags or []:
+        key, sep, value = str(tag).partition("=")
+        key = key.strip().lower()
+        for name in ("actor_origin", "actor_role", "logical_object_id"):
+            if sep and value.strip() and key in (f"simcodearena.{name}", name) and name not in found:
+                found[name] = value.strip()
+    return found
 
 
 def generated_stable_id(actor_name: str, class_path: str, component_asset_paths: Iterable[str]) -> str:
@@ -244,9 +260,11 @@ def apply_offline(
                                            if not str(t).startswith("simcodearena.")])
                 expect.setdefault("properties", dict(template.get("properties") or {}))
             source = op.get("from") or {}
-            tags = list(expect.get("tags") or [])
+            # Explicit ``tags`` win over the template's, as in the editor builder.
+            tags = list(op["tags"] if op.get("tags") is not None else expect.get("tags") or [])
             if op.get("identity_tag"):
                 tags.append(STABLE_ID_TAG_PREFIX + op["stable_id"])
+            benchmark = _benchmark_tags(tags)
             class_path = source.get("class") or "/Script/Engine.StaticMeshActor"
             name = op["object_name"]
             new_actor = {
@@ -258,9 +276,9 @@ def apply_offline(
                 "component_asset_paths": sorted(expect.get("component_asset_paths") or ([source["static_mesh"]] if source.get("static_mesh") else [])),
                 "component_material_slots": [dict(s) for s in expect.get("material_slots") or []],
                 "actor_tags": tags,
-                "actor_origin": None,
-                "actor_role": None,
-                "logical_object_id": None,
+                "actor_origin": benchmark.get("actor_origin"),
+                "actor_role": benchmark.get("actor_role"),
+                "logical_object_id": benchmark.get("logical_object_id"),
                 "attachment_parent_path": None,
                 "properties": dict(expect.get("properties") or {}),
                 "transform": {

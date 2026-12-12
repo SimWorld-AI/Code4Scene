@@ -31,9 +31,9 @@
     "actor_count": 264
   },
   "cases": [
-    "comp-39-desert-east-wall-pair-repair-v2",
-    "comp-60-desert-oasis-wall-symmetry-repair-v3",
-    "comp-79-desert-east-wall-recovery-v3",
-    "comp-80-desert-central-wall-replacement-v2"
+    "i2s_013",
+    "i2s_044",
+    "i2s_057",
+    "i2s_075"
   ]
 }

@@ -76,7 +76,7 @@ def test_missing_packs_block_only_the_steps_that_use_them(tmp_path, monkeypatch)
     editor, calls = _editor(tmp_path, monkeypatch)
     assert _run(project, editor, tmp_path / "ds", "--steps", "blank", "--cases", T2S_CASE) == 0
     assert _run(project, editor, tmp_path / "ds", "--steps", "gt",
-                "--cases", "a20-s01-extra-chair-removal") == 2
+                "--cases", "i2s_052") == 2
     assert len(calls.read_text().splitlines()) == 1
 
 
@@ -101,7 +101,7 @@ def test_a_dry_run_changes_nothing(tmp_path):
     assert not (dataset / "agent").exists() and (dataset / "jobs" / "blank.job.json").is_file()
 
 
-@pytest.mark.parametrize("extra", [["--cases", "a20-s01-extra-chair-removal", "a20-s01-extra-chair-remvoal"],
+@pytest.mark.parametrize("extra", [["--cases", "i2s_052", "i2s_0062"],
                                    ["--settings", "indoors"]], ids=["case", "setting"])
 def test_an_unknown_case_or_setting_is_an_error(tmp_path, extra):
     project = _project(tmp_path)
@@ -134,7 +134,7 @@ def _write_views(group):
 
 
 def test_one_failed_render_does_not_stop_the_other_levels(tmp_path, monkeypatch):
-    cases = catalog.load_cases(selected=["a20-s01-extra-chair-removal", "indoor-atomic-v1-041"])
+    cases = catalog.load_cases(selected=["i2s_052", "i2s_042"])
     calls = []
 
     def fake_run_job(args, name, group, render=False):
@@ -156,7 +156,7 @@ def test_one_failed_render_does_not_stop_the_other_levels(tmp_path, monkeypatch)
 
 
 def test_render_needs_pillow_or_ffmpeg(tmp_path, monkeypatch):
-    cases = catalog.load_cases(selected=["a20-s01-extra-chair-removal"])
+    cases = catalog.load_cases(selected=["i2s_052"])
     monkeypatch.setattr(build, "_have_pillow", lambda: False)
     monkeypatch.setattr(build.shutil, "which", lambda name: None)
     monkeypatch.setattr(build, "run_job", lambda *a, **k: pytest.fail("rendered without a way to publish"))
@@ -177,7 +177,7 @@ def test_without_pillow_ffmpeg_resizes_png_views(tmp_path, monkeypatch):
 
 
 def test_verify_reports_a_recipe_target_missing_from_the_local_gt(tmp_path, monkeypatch):
-    cases = catalog.load_cases(selected=["a20-s01-extra-chair-removal", "indoor-atomic-v1-041"])
+    cases = catalog.load_cases(selected=["i2s_052", "i2s_042"])
     for case in cases:
         for kind, key in (("gt", case.scene_id), ("input", case.case_id)):
             path = tmp_path / "snapshots" / kind / f"{key}.scene.json"

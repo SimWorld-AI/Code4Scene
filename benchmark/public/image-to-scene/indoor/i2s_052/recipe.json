@@ -1,0 +1,46 @@
+{
+  "schema_version": "code4scene.recipe.v1",
+  "case_id": "i2s_052",
+  "setting": "image-to-scene/indoor",
+  "scene_id": "archviz-apartment",
+  "scene_spec": "../../../scenes/archviz-apartment/scene.json",
+  "source_map": "/Game/ArchVizInteriorVol2/Maps/Apartment",
+  "ground_truth_map": "/Game/Code4SceneGT/archviz-apartment/GT",
+  "input_map": "/Game/Code4SceneInputs/i2s_052/Input",
+  "level_structure": [],
+  "operations": [
+    {
+      "op": "spawn_actor",
+      "stable_id": "sca_source_4b8957469bec40f4b4efce7983da13cf",
+      "identity_tag": true,
+      "tags": [
+        "simcodearena.actor_origin=source"
+      ],
+      "object_name": "StaticMeshActor_0",
+      "label": "SM_Chair5",
+      "from": {
+        "static_mesh": "/Game/ArchVizInteriorVol2/Meshes/SM_Chair.SM_Chair"
+      },
+      "location_cm": [
+        30.0,
+        -110.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        -45.00000000000001,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "expect": {
+        "like": "sca_source_7e9bc928cf765aa4a3afa07b608ad594"
+      }
+    }
+  ],
+  "expected_input_fingerprint": "input.fingerprint.json",
+  "expected_ground_truth_fingerprint": "../../../scenes/archviz-apartment/gt.fingerprint.json"
+}

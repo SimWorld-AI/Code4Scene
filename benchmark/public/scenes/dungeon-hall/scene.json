@@ -39,7 +39,7 @@
     "actor_count": 1022
   },
   "cases": [
-    "indoor-atomic-v1-041",
-    "indoor-atomic-v1-042"
+    "i2s_042",
+    "i2s_060"
   ]
 }

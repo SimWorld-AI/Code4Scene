@@ -31,8 +31,8 @@
     "actor_count": 2669
   },
   "cases": [
-    "comp-09-winter-square-bench-recovery-v2",
-    "comp-46-winter-entry-lamppost-pair-repair-v2",
-    "comp-66-winter-wrong-fixture-replacement-v2"
+    "i2s_012",
+    "i2s_065",
+    "i2s_074"
   ]
 }

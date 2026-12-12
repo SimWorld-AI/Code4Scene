@@ -31,11 +31,11 @@
     "actor_count": 524
   },
   "cases": [
-    "comp-25-route66-fuel-pump-recovery-v2",
-    "comp-26-route66-seating-vignette-recovery-v2",
-    "comp-27-route66-chair-pair-repair-v2",
-    "comp-28-route66-rear-barrel-reset-v2",
-    "comp-53-route66-forecourt-barrel-replacement-v2",
-    "comp-54-route66-crate-pair-recovery-v2"
+    "i2s_010",
+    "i2s_034",
+    "i2s_038",
+    "i2s_051",
+    "i2s_056",
+    "i2s_063"
   ]
 }

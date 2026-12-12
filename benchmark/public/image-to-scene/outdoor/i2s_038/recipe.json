@@ -1,0 +1,60 @@
+{
+  "schema_version": "code4scene.recipe.v1",
+  "case_id": "i2s_038",
+  "setting": "image-to-scene/outdoor",
+  "scene_id": "route66-gas-station",
+  "scene_spec": "../../../scenes/route66-gas-station/scene.json",
+  "source_map": "/Game/Gas_Station/Maps/Demo_Scene",
+  "ground_truth_map": "/Game/Code4SceneGT/route66-gas-station/GT",
+  "input_map": "/Game/Code4SceneInputs/i2s_038/Input",
+  "level_structure": [],
+  "operations": [
+    {
+      "op": "set_transform",
+      "target": "sca_source_98f1bacb2125584dbd662ce177bc0f10",
+      "location_cm": [
+        -239.26823043823242,
+        471.263671875,
+        128.29698181152344
+      ],
+      "rotation_deg": [
+        0.0,
+        25.366626739501953,
+        -0.0
+      ]
+    },
+    {
+      "op": "spawn_actor",
+      "stable_id": "sca_source_4cd0fc7e0f62593c9980e18d988a8397",
+      "identity_tag": true,
+      "tags": [
+        "simcodearena.actor_origin=source"
+      ],
+      "object_name": "Props_Chair7_441",
+      "label": "Props_Chair7",
+      "from": {
+        "static_mesh": "/Game/Gas_Station/Assets/Meshes/_Props/SM_Large_Chair.SM_Large_Chair"
+      },
+      "location_cm": [
+        -22.791229248046875,
+        457.2802429199219,
+        129.05465698242188
+      ],
+      "rotation_deg": [
+        0.0,
+        13.20116806030274,
+        -0.0
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "expect": {
+        "like": "sca_source_d58b06a564e35f8abfa7dae7fa36aded"
+      }
+    }
+  ],
+  "expected_input_fingerprint": "input.fingerprint.json",
+  "expected_ground_truth_fingerprint": "../../../scenes/route66-gas-station/gt.fingerprint.json"
+}

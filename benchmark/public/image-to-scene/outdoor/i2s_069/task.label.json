@@ -1,0 +1,6 @@
+{
+  "canonical_map": "/Game/Code4SceneGT/train-station/GT",
+  "source_level": "/Game/Code4SceneGT/train-station/GT",
+  "gt_id": "i2s_069",
+  "schema_version": "scenebench.outdoor_compositional_repair_label.v1"
+}

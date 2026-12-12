@@ -317,7 +317,8 @@ Every saved copy of the benchmark's levels that exists from the scoring runs
 was fingerprinted when these files were produced. All copies of each GT level
 agree, and all copies of each Input level agree except for the middle-east
 Inputs, which were changed once during the benchmark's preparation; the
-shipped expectation is the later version.
+shipped expectation is the later version. The 23 Inputs with an injected actor
+have since changed again (see [Case ids and injected actors](#case-ids-and-injected-actors)).
 
 ## Scene-specific notes
 
@@ -335,9 +336,25 @@ shipped expectation is the later version.
   both applied by `scene.json`: the clock Blueprint, which references a curve
   asset the pack does not ship, is replaced by the clock mesh as a static actor
   at the same transform, and two rear chairs are set to a mirror-symmetric pose.
-* Some indoor Input levels contain an extra actor whose label begins with
-  `SB_ATOMIC20_EXTRA__` or `SB_ATOMIC80_EXTRA__`; that is the label the
-  benchmark's Input levels used and it is reproduced as is.
+
+## Case ids and injected actors
+
+An agent sees its case id: it is in the start level's path
+(`/Game/Code4SceneInputs/<case>/Input`), in `case.json` and in the folder
+names a harness creates. Image-to-scene case ids are therefore opaque
+(`i2s_001` to `i2s_075`, numbered in random order) and say nothing about the
+edit. `benchmark/i2s-id-map.csv` maps each id to the descriptive id that
+earlier versions of this repository and the paper's per-case results use.
+
+In 23 cases the Input contains an injected actor that the agent should
+remove. Earlier versions of the recipes gave it a label that named it as the
+corruption (`…_CorruptDuplicate`, `…_CorruptMirror`, `SB_ATOMIC…_EXTRA__…`),
+a default object name and a generated stable ID, and no
+`simcodearena.actor_origin` tag, which every actor of the pack carries. Its
+`spawn_actor` op now gives it an ordinary object name, label and stable ID of
+the same form as the pack's own actors and the same tags, so nothing but its
+placement sets it apart. The expected Input fingerprints of those 23 cases
+changed accordingly; no other case's level changed.
 
 ## Time estimates
 

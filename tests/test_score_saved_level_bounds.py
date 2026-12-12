@@ -12,8 +12,8 @@ import yaml
 from code4scene.core import inventory
 
 REPO = Path(__file__).resolve().parents[1]
-TASK = REPO / "benchmark/public/image-to-scene/indoor/indoor-atomic-v1-013/task.yaml"
-HIGH_SCHOOL_TASK = REPO / "benchmark/public/image-to-scene/indoor/indoor-atomic-v2-053/task.yaml"
+TASK = REPO / "benchmark/public/image-to-scene/indoor/i2s_073/task.yaml"
+HIGH_SCHOOL_TASK = REPO / "benchmark/public/image-to-scene/indoor/i2s_002/task.yaml"
 GT = "/Game/Code4SceneGT/archviz-apartment/GT"
 CANDIDATE = "/Game/SavedScenes/run_013"
 WORKING = CANDIDATE + "__c4s_scoring"

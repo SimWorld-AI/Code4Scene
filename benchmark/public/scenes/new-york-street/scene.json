@@ -31,10 +31,10 @@
     "actor_count": 803
   },
   "cases": [
-    "comp-02-new-york-bench-reset-v2",
-    "comp-41-new-york-storefront-planter-pair-recovery-v2",
-    "comp-42-new-york-sidewalk-bench-pair-repair-v2",
-    "comp-61-new-york-mailbox-pair-repair-v2",
-    "comp-62-new-york-bench-trash-bay-repair-v2"
+    "i2s_011",
+    "i2s_014",
+    "i2s_024",
+    "i2s_027",
+    "i2s_059"
   ]
 }

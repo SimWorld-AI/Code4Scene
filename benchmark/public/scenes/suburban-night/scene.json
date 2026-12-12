@@ -31,10 +31,10 @@
     "actor_count": 756
   },
   "cases": [
-    "comp-23-suburban-patio-table-pair-v3",
-    "comp-24-suburban-patio-set-repair-v3",
-    "comp-51-suburban-driveway-mailbox-recovery-v2",
-    "comp-52-suburban-patio-table-symmetry-repair-v2",
-    "comp-72-suburban-umbrella-pair-repair-v2"
+    "i2s_004",
+    "i2s_018",
+    "i2s_036",
+    "i2s_043",
+    "i2s_047"
   ]
 }

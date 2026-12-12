@@ -1,0 +1,60 @@
+{
+  "schema_version": "code4scene.recipe.v1",
+  "case_id": "i2s_014",
+  "setting": "image-to-scene/outdoor",
+  "scene_id": "new-york-street",
+  "scene_spec": "../../../scenes/new-york-street/scene.json",
+  "source_map": "/Game/Street_NY/Maps/Demo",
+  "ground_truth_map": "/Game/Code4SceneGT/new-york-street/GT",
+  "input_map": "/Game/Code4SceneInputs/i2s_014/Input",
+  "level_structure": [],
+  "operations": [
+    {
+      "op": "set_transform",
+      "target": "sca_source_eca332ec37ca5114a4e9b485ac3eebe8",
+      "rotation_deg": [
+        0.0,
+        -45.00000000000001,
+        0.0
+      ],
+      "scale": [
+        1.3,
+        0.8,
+        1.2
+      ]
+    },
+    {
+      "op": "spawn_actor",
+      "stable_id": "sca_source_aa46e624b54a584f95c1864c15ec096f",
+      "identity_tag": true,
+      "tags": [
+        "simcodearena.actor_origin=source"
+      ],
+      "object_name": "Mailbox4_692",
+      "label": "Mailbox4",
+      "from": {
+        "static_mesh": "/Game/Street_NY/Models/Props/SM_Mailbox.SM_Mailbox"
+      },
+      "location_cm": [
+        1466.174560546875,
+        542.2686767578125,
+        7.62939453125e-06
+      ],
+      "rotation_deg": [
+        0.0,
+        25.0,
+        -0.0
+      ],
+      "scale": [
+        1.15,
+        1.15,
+        1.15
+      ],
+      "expect": {
+        "like": "sca_source_1b6b9865d98c538a9d7730307c0479f0"
+      }
+    }
+  ],
+  "expected_input_fingerprint": "input.fingerprint.json",
+  "expected_ground_truth_fingerprint": "../../../scenes/new-york-street/gt.fingerprint.json"
+}

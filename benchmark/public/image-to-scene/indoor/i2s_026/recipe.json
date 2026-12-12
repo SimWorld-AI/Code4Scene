@@ -1,0 +1,46 @@
+{
+  "schema_version": "code4scene.recipe.v1",
+  "case_id": "i2s_026",
+  "setting": "image-to-scene/indoor",
+  "scene_id": "medieval-forge",
+  "scene_spec": "../../../scenes/medieval-forge/scene.json",
+  "source_map": "/Game/MedievalForgePack/Maps/Forge_SampleMap",
+  "ground_truth_map": "/Game/Code4SceneGT/medieval-forge/GT",
+  "input_map": "/Game/Code4SceneInputs/i2s_026/Input",
+  "level_structure": [],
+  "operations": [
+    {
+      "op": "spawn_actor",
+      "stable_id": "sca_source_cb698b613b1d4adba4cdac5d0fbbcd50",
+      "identity_tag": true,
+      "tags": [
+        "simcodearena.actor_origin=source"
+      ],
+      "object_name": "StaticMeshActor_0",
+      "label": "SM_WoodBox15",
+      "from": {
+        "static_mesh": "/Game/MedievalForgePack/Props/SM_WoodBox.SM_WoodBox"
+      },
+      "location_cm": [
+        -500.0,
+        300.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        -25.0,
+        0.0
+      ],
+      "scale": [
+        0.707092,
+        0.707092,
+        0.707092
+      ],
+      "expect": {
+        "like": "sca_source_d58a56e27eb95aafb41b3cd4798616c2"
+      }
+    }
+  ],
+  "expected_input_fingerprint": "input.fingerprint.json",
+  "expected_ground_truth_fingerprint": "../../../scenes/medieval-forge/gt.fingerprint.json"
+}

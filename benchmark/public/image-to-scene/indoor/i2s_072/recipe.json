@@ -1,0 +1,46 @@
+{
+  "schema_version": "code4scene.recipe.v1",
+  "case_id": "i2s_072",
+  "setting": "image-to-scene/indoor",
+  "scene_id": "downtown-office",
+  "scene_spec": "../../../scenes/downtown-office/scene.json",
+  "source_map": "/Game/Office/Maps/Demo",
+  "ground_truth_map": "/Game/Code4SceneGT/downtown-office/GT",
+  "input_map": "/Game/Code4SceneInputs/i2s_072/Input",
+  "level_structure": [],
+  "operations": [
+    {
+      "op": "spawn_actor",
+      "stable_id": "sca_source_0012d066a0ed48868772e12c97a783fb",
+      "identity_tag": true,
+      "tags": [
+        "simcodearena.actor_origin=source"
+      ],
+      "object_name": "StaticMeshActor_126",
+      "label": "Sm_Chair38",
+      "from": {
+        "static_mesh": "/Game/Office/Meshes/Sm_Chair01.Sm_Chair01"
+      },
+      "location_cm": [
+        -1270.0,
+        1050.0,
+        550.0
+      ],
+      "rotation_deg": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "expect": {
+        "like": "sca_source_9ecee4416dd25c67a07e540e67ef5c24"
+      }
+    }
+  ],
+  "expected_input_fingerprint": "input.fingerprint.json",
+  "expected_ground_truth_fingerprint": "../../../scenes/downtown-office/gt.fingerprint.json"
+}

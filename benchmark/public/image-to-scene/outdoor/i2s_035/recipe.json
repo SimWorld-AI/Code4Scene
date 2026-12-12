@@ -1,0 +1,75 @@
+{
+  "schema_version": "code4scene.recipe.v1",
+  "case_id": "i2s_035",
+  "setting": "image-to-scene/outdoor",
+  "scene_id": "middle-east-river",
+  "scene_spec": "../../../scenes/middle-east-river/scene.json",
+  "source_map": "/Game/MiddleEasternTown/Levels/L_MiddleEasternTown",
+  "ground_truth_map": "/Game/Code4SceneGT/middle-east-river/GT",
+  "input_map": "/Game/Code4SceneInputs/i2s_035/Input",
+  "level_structure": [
+    {
+      "op": "retarget_streaming_level",
+      "from": "/Game/Code4SceneGT/middle-east-river/buildings_gt",
+      "to": "/Game/Code4SceneInputs/_shared/middle-east-river/buildings_base",
+      "copy_package": true,
+      "note": "The Input streams a copy of the GT's custom sublevel under the Input root so that no Input package references the scorer-only GT root."
+    }
+  ],
+  "operations": [
+    {
+      "op": "set_transform",
+      "target": "sca_source_098812e70ee856f8b5faffa14bc53ad8",
+      "location_cm": [
+        -17301.830317032283,
+        -9346.17658102071,
+        -239.79195310996707
+      ],
+      "rotation_deg": [
+        0.0,
+        100.67914581298828,
+        -0.0
+      ],
+      "scale": [
+        1.25,
+        0.82,
+        1.15
+      ]
+    },
+    {
+      "op": "spawn_actor",
+      "stable_id": "sca_source_ffef020474895ab98f614c4cb65dbd1f",
+      "identity_tag": true,
+      "tags": [
+        "Bazaar",
+        "Storage01",
+        "simcodearena.actor_origin=source"
+      ],
+      "object_name": "BPP_LI_Food_01_Shop_C_14",
+      "label": "BPP_LI_Food_01_Shop11",
+      "from": {
+        "class": "/Game/MiddleEasternTown/Blueprints/PackedBlueprints/Markets/BPP_LI_Food_01_Shop.BPP_LI_Food_01_Shop_C"
+      },
+      "location_cm": [
+        -16021.830317032283,
+        -10226.17658102071,
+        -239.79195310996707
+      ],
+      "rotation_deg": [
+        0.0,
+        84.67914581298831,
+        -0.0
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "expect": {
+        "like": "sca_source_f4b71e3711fd51a0bf3cc752563dba1a"
+      }
+    }
+  ],
+  "expected_input_fingerprint": "input.fingerprint.json",
+  "expected_ground_truth_fingerprint": "../../../scenes/middle-east-river/gt.fingerprint.json"
+}

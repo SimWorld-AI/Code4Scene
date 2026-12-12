@@ -1,0 +1,65 @@
+{
+  "schema_version": "code4scene.recipe.v1",
+  "case_id": "i2s_065",
+  "setting": "image-to-scene/outdoor",
+  "scene_id": "winter-town",
+  "scene_spec": "../../../scenes/winter-town/scene.json",
+  "source_map": "/Game/WinterTown/Maps/RussianWinterTownDemo02",
+  "ground_truth_map": "/Game/Code4SceneGT/winter-town/GT",
+  "input_map": "/Game/Code4SceneInputs/i2s_065/Input",
+  "level_structure": [],
+  "operations": [
+    {
+      "op": "set_transform",
+      "target": "sca_source_22943efed2b15315ae41810de395586c",
+      "location_cm": [
+        1671.123291015625,
+        -948.51123046875,
+        50.0
+      ],
+      "rotation_deg": [
+        0.0,
+        -132.0005035400391,
+        0.0
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        0.76
+      ]
+    },
+    {
+      "op": "spawn_actor",
+      "stable_id": "sca_source_3dbbf8a23d7a586f898ad47bfb09262e",
+      "identity_tag": true,
+      "tags": [
+        "simcodearena.actor_origin=source"
+      ],
+      "object_name": "SM_LampPost6",
+      "label": "SM_LampPost6",
+      "from": {
+        "static_mesh": "/Game/WinterTown/Meshes/SM_LampPost01.SM_LampPost01"
+      },
+      "location_cm": [
+        1751.123291015625,
+        -548.51123046875,
+        50.0
+      ],
+      "rotation_deg": [
+        0.0,
+        -150.0005035400391,
+        0.0
+      ],
+      "scale": [
+        -0.82,
+        0.82,
+        0.82
+      ],
+      "expect": {
+        "like": "sca_source_714a699c3d33541399f30f7b79fc9dbe"
+      }
+    }
+  ],
+  "expected_input_fingerprint": "input.fingerprint.json",
+  "expected_ground_truth_fingerprint": "../../../scenes/winter-town/gt.fingerprint.json"
+}

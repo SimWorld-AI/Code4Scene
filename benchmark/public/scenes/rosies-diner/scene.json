@@ -31,11 +31,11 @@
     "actor_count": 3534
   },
   "cases": [
-    "comp-17-rosies-service-bin-reset-v3",
-    "comp-18-rosies-roadside-billboard-reset-v3",
-    "comp-20-rosies-crate-bin-layout-v2",
-    "comp-49-rosies-service-garbage-recovery-v2",
-    "comp-69-rosies-north-bin-pair-repair-v2",
-    "comp-70-rosies-east-garbage-bag-recovery-v2"
+    "i2s_015",
+    "i2s_020",
+    "i2s_046",
+    "i2s_055",
+    "i2s_058",
+    "i2s_066"
   ]
 }

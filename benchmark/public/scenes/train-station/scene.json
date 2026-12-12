@@ -31,10 +31,10 @@
     "actor_count": 3888
   },
   "cases": [
-    "comp-05-train-east-bench-recovery-v2",
-    "comp-08-train-crossing-sign-reset-v2",
-    "comp-44-train-east-bin-replacement-v2",
-    "comp-63-train-parking-sign-recovery-v2",
-    "comp-64-train-streetlamp-pair-repair-v2"
+    "i2s_001",
+    "i2s_023",
+    "i2s_033",
+    "i2s_062",
+    "i2s_069"
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "schema_version": "code4scene.recipe.v1",
+  "case_id": "i2s_074",
+  "setting": "image-to-scene/outdoor",
+  "scene_id": "winter-town",
+  "scene_spec": "../../../scenes/winter-town/scene.json",
+  "source_map": "/Game/WinterTown/Maps/RussianWinterTownDemo02",
+  "ground_truth_map": "/Game/Code4SceneGT/winter-town/GT",
+  "input_map": "/Game/Code4SceneInputs/i2s_074/Input",
+  "level_structure": [],
+  "operations": [
+    {
+      "op": "remove_actor",
+      "target": "sca_source_85454b0ae5be52f3b795ab1b58667249"
+    }
+  ],
+  "expected_input_fingerprint": "input.fingerprint.json",
+  "expected_ground_truth_fingerprint": "../../../scenes/winter-town/gt.fingerprint.json"
+}

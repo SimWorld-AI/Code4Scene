@@ -31,11 +31,11 @@
     "actor_count": 95
   },
   "cases": [
-    "a20-s01-extra-chair-removal",
-    "indoor-atomic-v1-013",
-    "indoor-atomic-v1-037",
-    "indoor-atomic-v1-038",
-    "indoor-atomic-v1-049",
-    "indoor-atomic-v1-070"
+    "i2s_030",
+    "i2s_032",
+    "i2s_052",
+    "i2s_053",
+    "i2s_054",
+    "i2s_073"
   ]
 }

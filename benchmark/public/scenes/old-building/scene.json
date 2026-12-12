@@ -40,11 +40,11 @@
     "actor_count": 473
   },
   "cases": [
-    "comp-29-old-industrial-bench-reset-v2",
-    "comp-30-old-industrial-air-tank-recovery-v2",
-    "comp-31-old-industrial-pallet-bay-repair-v2",
-    "comp-55-old-industrial-pallet-recovery-v3",
-    "comp-56-old-industrial-barrel-symmetry-repair-v2",
-    "comp-76-old-industrial-barrel-row-repair-v2"
+    "i2s_008",
+    "i2s_009",
+    "i2s_016",
+    "i2s_040",
+    "i2s_041",
+    "i2s_045"
   ]
 }

@@ -31,8 +31,8 @@
     "actor_count": 3168
   },
   "cases": [
-    "a20-s03-extra-upper-chair-removal",
-    "a20-s03-upper-chair-scaling",
-    "indoor-atomic-v1-020"
+    "i2s_005",
+    "i2s_006",
+    "i2s_072"
   ]
 }

@@ -73,7 +73,7 @@ def _package(tmp_path, case_ids):
 
 def test_package_writes_agent_and_scorer_trees(tmp_path):
     t2s = (REPO / "benchmark" / "public-t2s-cases.txt").read_text(encoding="utf-8").split()[0]
-    ids = ["a20-s01-extra-chair-removal", "comp-02-new-york-bench-reset-v2", t2s]
+    ids = ["i2s_052", "i2s_059", t2s]
     cases = _package(tmp_path, ids)
     for case in cases:
         agent = build.agent_dir(tmp_path, case)
@@ -99,7 +99,7 @@ def test_package_writes_agent_and_scorer_trees(tmp_path):
 def test_render_publishes_reference_views_into_the_agent_tree(tmp_path, monkeypatch):
     from PIL import Image
 
-    cases = catalog.load_cases(selected=["a20-s01-extra-chair-removal"])
+    cases = catalog.load_cases(selected=["i2s_052"])
 
     def fake_run_job(args, name, group, render=False):
         for task in group:

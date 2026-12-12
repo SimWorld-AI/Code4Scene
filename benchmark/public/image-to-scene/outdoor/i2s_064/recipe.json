@@ -1,0 +1,19 @@
+{
+  "schema_version": "code4scene.recipe.v1",
+  "case_id": "i2s_064",
+  "setting": "image-to-scene/outdoor",
+  "scene_id": "rural-australia",
+  "scene_spec": "../../../scenes/rural-australia/scene.json",
+  "source_map": "/Game/RuralAustralia/Maps/RuralAustralia_Example_02",
+  "ground_truth_map": "/Game/Code4SceneGT/rural-australia/GT",
+  "input_map": "/Game/Code4SceneInputs/i2s_064/Input",
+  "level_structure": [],
+  "operations": [
+    {
+      "op": "remove_actor",
+      "target": "sca_source_20d0c9c0cb7d57e49c6dcd0c9a758518"
+    }
+  ],
+  "expected_input_fingerprint": "input.fingerprint.json",
+  "expected_ground_truth_fingerprint": "../../../scenes/rural-australia/gt.fingerprint.json"
+}

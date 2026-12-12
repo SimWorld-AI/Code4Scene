@@ -1,0 +1,60 @@
+{
+  "schema_version": "code4scene.recipe.v1",
+  "case_id": "i2s_046",
+  "setting": "image-to-scene/outdoor",
+  "scene_id": "rosies-diner",
+  "scene_spec": "../../../scenes/rosies-diner/scene.json",
+  "source_map": "/Game/Diner/Maps/Diner",
+  "ground_truth_map": "/Game/Code4SceneGT/rosies-diner/GT",
+  "input_map": "/Game/Code4SceneInputs/i2s_046/Input",
+  "level_structure": [],
+  "operations": [
+    {
+      "op": "set_transform",
+      "target": "sca_source_a273db8d880f58208f4e8b8f5508d074",
+      "rotation_deg": [
+        43.48215866088868,
+        -107.99987792968751,
+        90.00012207031251
+      ],
+      "scale": [
+        1.38125,
+        0.87125,
+        1.275
+      ]
+    },
+    {
+      "op": "spawn_actor",
+      "stable_id": "sca_source_a391fb4a6c4e5d5c8d1ea9555541a894",
+      "identity_tag": true,
+      "tags": [
+        "simcodearena.actor_origin=source"
+      ],
+      "object_name": "SM_Trashcan6",
+      "label": "SM_Trashcan6",
+      "from": {
+        "static_mesh": "/Game/Diner/Meshs/Props/SM_Trashcan01.SM_Trashcan01"
+      },
+      "location_cm": [
+        -845.533935546875,
+        1607.03076171875,
+        142.6958465576172
+      ],
+      "rotation_deg": [
+        43.48215866088867,
+        -27.999881744384766,
+        90.00012207031247
+      ],
+      "scale": [
+        1.2218749999999998,
+        1.2218749999999998,
+        1.2218749999999998
+      ],
+      "expect": {
+        "like": "sca_source_04c9f26f8a26559ca03f88e645192c93"
+      }
+    }
+  ],
+  "expected_input_fingerprint": "input.fingerprint.json",
+  "expected_ground_truth_fingerprint": "../../../scenes/rosies-diner/gt.fingerprint.json"
+}

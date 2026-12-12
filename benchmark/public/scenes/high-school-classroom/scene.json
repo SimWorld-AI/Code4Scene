@@ -94,8 +94,8 @@
     "actor_count": 233
   },
   "cases": [
-    "a20-s02-school-chair-rotation-v2",
-    "indoor-atomic-v2-053",
-    "indoor-atomic-v2-054"
+    "i2s_002",
+    "i2s_031",
+    "i2s_070"
   ]
 }

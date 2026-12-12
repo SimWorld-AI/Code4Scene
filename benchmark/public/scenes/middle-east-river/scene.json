@@ -432,12 +432,12 @@
     "actor_count": 6694
   },
   "cases": [
-    "comp-13-middle-east-market-awning-recovery-v4",
-    "comp-15-middle-east-produce-stall-reset-v4",
-    "comp-16-middle-east-fountain-reset-v2",
-    "comp-47-middle-east-rooftop-awning-replacement-v4",
-    "comp-48-middle-east-market-awning-symmetry-repair-v3",
-    "comp-67-middle-east-canopy-recovery-v2",
-    "comp-68-middle-east-canopy-pair-repair-v2"
+    "i2s_022",
+    "i2s_025",
+    "i2s_029",
+    "i2s_035",
+    "i2s_049",
+    "i2s_068",
+    "i2s_071"
   ]
 }

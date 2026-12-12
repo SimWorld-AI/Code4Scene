@@ -1,0 +1,60 @@
+{
+  "schema_version": "code4scene.recipe.v1",
+  "case_id": "i2s_004",
+  "setting": "image-to-scene/outdoor",
+  "scene_id": "suburban-night",
+  "scene_spec": "../../../scenes/suburban-night/scene.json",
+  "source_map": "/Game/Modular_house/Maps/Enviroment_Night",
+  "ground_truth_map": "/Game/Code4SceneGT/suburban-night/GT",
+  "input_map": "/Game/Code4SceneInputs/i2s_004/Input",
+  "level_structure": [],
+  "operations": [
+    {
+      "op": "set_transform",
+      "target": "sca_source_3729cedcaef05acabe2bcf58f88e22f2",
+      "rotation_deg": [
+        0.0,
+        -134.0,
+        0.0
+      ],
+      "scale": [
+        1.28,
+        1.28,
+        1.18
+      ]
+    },
+    {
+      "op": "spawn_actor",
+      "stable_id": "sca_source_0aef2b532faa5a25954b6046efed7064",
+      "identity_tag": true,
+      "tags": [
+        "simcodearena.actor_origin=source"
+      ],
+      "object_name": "StaticMeshActor_893",
+      "label": "SM_Umbrella_6",
+      "from": {
+        "static_mesh": "/Game/Modular_house/Meshes/Outdoor/SM_Umbrella_01.SM_Umbrella_01"
+      },
+      "location_cm": [
+        3719.000041,
+        1491.000006,
+        -39.0
+      ],
+      "rotation_deg": [
+        0.0,
+        152.0,
+        -0.0
+      ],
+      "scale": [
+        0.82,
+        0.82,
+        0.82
+      ],
+      "expect": {
+        "like": "sca_source_fa3c7e6b12b355c29d4bae0761642642"
+      }
+    }
+  ],
+  "expected_input_fingerprint": "input.fingerprint.json",
+  "expected_ground_truth_fingerprint": "../../../scenes/suburban-night/gt.fingerprint.json"
+}
